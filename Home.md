@@ -3,3 +3,8 @@ In this wiki i will be showing you what methods from my code you can use and wha
 
 
 Links:
+[How to set up](https://github.com/sirhamsteralot/HaE-ACP/wiki/How-to-set-up)
+[The main function](https://github.com/sirhamsteralot/HaE-ACP/wiki/the-Main-function)
+[Constructors](https://github.com/sirhamsteralot/HaE-ACP/wiki/Constructors)
+[setting vars](https://github.com/sirhamsteralot/HaE-ACP/wiki/compile-time-setting-vars)
+[Properties](https://github.com/sirhamsteralot/HaE-ACP/wiki/Runtime-Properties)
