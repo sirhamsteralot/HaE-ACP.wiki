@@ -8,4 +8,4 @@ Pass the PB argument string directly to it
 returns the senderId, only valid when the main function returns something that is not null!.
 
 ## Returns
-returns the recieved message when there is one, otherwise it will be null.
+returns the recieved message when there is one, if nothing is received it will be null.
