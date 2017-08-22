@@ -12,12 +12,12 @@ then in the Program constructor instanciate it with one of the [Constructor over
 ## Step 3, Setting up the main function
 Take a look at the [Main function](https://github.com/sirhamsteralot/HaE-ACP/wiki/the-Main-function)'s documentation for this one and then make sure to pass it the argument directly from the PB Main() like this:
 
-`void Main(string argument) {`
-  `long senderId;`
-  `string[] msg;`
+    void Main(string argument) {
+      long senderId;
+      string[] msg;
 
-  `msg = myWrapper.Main(argument, out senderId);`
-`}`
+      msg = myWrapper.Main(argument, out senderId);
+    }
 
 after setting that up and making sure it gets run each tick you are ready to go :)
 make sure to look at the other [functions](https://github.com/sirhamsteralot/HaE-ACP/wiki/Functions) on the wiki to see how to send a message  :)
