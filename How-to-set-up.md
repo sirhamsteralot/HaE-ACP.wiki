@@ -19,6 +19,6 @@ Take a look at the [Main function](https://github.com/sirhamsteralot/HaE-ACP/wik
       msg = myWrapper.Main(argument, out senderId);
     }
 
-after setting that up and making sure it gets run each tick you are ready to go :)
+after setting that up and making sure it gets run each tick (with an empty argument!!!) you are ready to go :)
 make sure to look at the other [functions](https://github.com/sirhamsteralot/HaE-ACP/wiki/Functions) on the wiki to see how to send a message  :)
 
